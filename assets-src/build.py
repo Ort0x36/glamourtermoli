@@ -5,7 +5,7 @@ import pathlib, sys
 HERE = pathlib.Path(__file__).resolve().parent; SITE_DIR = HERE.parent
 sys.path.insert(0, str(HERE))
 from simbolo import simbolo, schegge, FOGLIA  # noqa: E402
-SITE = "https://NOME.vercel.app/"
+SITE = "https://glamourtermoli.vercel.app/"
 OG_VER = 1
 PREVIEW = True   # noindex finché è un'anteprima
 
